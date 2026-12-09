@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Source Sans 3", "Segoe UI", sans-serif;
+  --font-display: "Fraunces", Georgia, serif;
+  --color-ink: #1c2420;
+  --color-muted: #5c675f;
+  --color-line: #e3dbcf;
+  --color-paper: #f3efe7;
+  --color-card: #fffcf8;
+  --color-teal: #0f5c54;
+  --color-expense: #9a3a32;
+  --color-expense-soft: #f6e4df;
+}

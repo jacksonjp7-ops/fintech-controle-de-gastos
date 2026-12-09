@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Histórico de outubro · Fintech · RM 575608</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,520;9..144,620&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="min-h-screen bg-paper font-sans text-ink antialiased">
+  <div class="mx-auto max-w-6xl px-4 py-6 sm:px-6 sm:py-8 lg:px-8 lg:py-10">
+    <header class="flex items-center justify-between gap-4">
+      <div class="flex items-center gap-3">
+        <span class="grid h-10 w-10 place-items-center rounded-[10px] bg-teal font-display text-xl font-semibold text-[#f4f0e8]" aria-hidden="true">F</span>
+        <span>
+          <strong class="block text-base leading-tight">Fintech</strong>
+          <span class="block text-xs text-muted">Controle de gastos</span>
+        </span>
+      </div>
+      <p class="text-right text-sm font-semibold text-muted">Competência · Outubro 2026</p>
+    </header>
+
+    <main class="mt-8">
+      <p class="text-xs font-bold tracking-[0.14em] text-teal uppercase">Lançamentos</p>
+      <h1 class="mt-2 font-display text-4xl font-medium tracking-tight sm:text-5xl">Histórico de outubro</h1>
+      <p class="mt-2 max-w-2xl text-base text-muted sm:text-lg">11 gastos entre 01/10/2026 e 13/10/2026. Recebimentos ocultos por este filtro.</p>
+
+      <section class="mt-6 rounded-2xl border border-line bg-card p-4 shadow-sm sm:p-5" aria-label="Filtros do histórico">
+        <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-[auto_auto_auto_1fr] lg:items-end">
+          <fieldset class="min-w-0 border-0 p-0">
+            <legend class="mb-2 text-xs font-bold text-[#3e4a43]">Tipo</legend>
+            <div class="flex flex-wrap gap-2">
+              <span class="inline-flex h-9 items-center rounded-full border border-[#d5cdbf] bg-white px-3 text-sm font-semibold text-[#3e4a43]">Todos</span>
+              <span class="inline-flex h-9 items-center rounded-full border border-[#d5cdbf] bg-white px-3 text-sm font-semibold text-[#3e4a43]">Recebimentos</span>
+              <span class="inline-flex h-9 items-center rounded-full border border-teal bg-teal px-3 text-sm font-semibold text-[#f6f3ec]">Gastos</span>
+            </div>
+          </fieldset>
+
+          <div>
+            <label class="mb-2 block text-xs font-bold text-[#3e4a43]" for="filtro-de">De</label>
+            <input id="filtro-de" class="h-11 w-full rounded-lg border border-[#d5cdbf] bg-white px-3 text-sm font-semibold sm:w-36" type="text" value="01/10/2026" readonly>
+          </div>
+
+          <div>
+            <label class="mb-2 block text-xs font-bold text-[#3e4a43]" for="filtro-ate">Até</label>
+            <input id="filtro-ate" class="h-11 w-full rounded-lg border border-[#d5cdbf] bg-white px-3 text-sm font-semibold sm:w-36" type="text" value="13/10/2026" readonly>
+          </div>
+
+          <div class="lg:justify-self-end">
+            <button class="h-11 w-full rounded-lg border border-[#cfc6b8] bg-white px-4 text-sm font-semibold sm:w-auto" type="button">Limpar filtros</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="mt-4 overflow-hidden rounded-2xl border border-line bg-card shadow-sm" aria-label="Lançamentos filtrados">
+        <div class="hidden border-b border-line bg-[#faf7f2] px-5 py-3 text-xs font-bold tracking-wide text-muted uppercase md:grid md:grid-cols-[7.5rem_minmax(0,1.5fr)_6.5rem_8rem_8.5rem] md:items-center">
+          <span>Data</span>
+          <span>Descrição</span>
+          <span>Tipo</span>
+          <span>Categoria</span>
+          <span class="text-right">Valor</span>
+        </div>
+
+        <div class="divide-y divide-line">
+          <article class="flex flex-col gap-1 px-4 py-3 md:grid md:grid-cols-[7.5rem_minmax(0,1.5fr)_6.5rem_8rem_8.5rem] md:items-center md:px-5">
+            <time class="text-sm text-muted" datetime="2026-10-13">13/10/2026</time>
+            <p class="font-semibold">Almoço no bandejão</p>
+            <div class="flex items-center gap-3 md:contents">
+              <span class="inline-flex w-fit rounded-full bg-expense-soft px-2.5 py-0.5 text-xs font-bold text-expense">Gasto</span>
+              <span class="text-sm text-muted">Alimentação</span>
+            </div>
+            <p class="text-right text-sm font-semibold text-expense tabular-nums">− R$ 86,40</p>
+          </article>
+
+          <article class="flex flex-col gap-1 px-4 py-3 md:grid md:grid-cols-[7.5rem_minmax(0,1.5fr)_6.5rem_8rem_8.5rem] md:items-center md:px-5">
+            <time class="text-sm text-muted" datetime="2026-10-13">13/10/2026</time>
+            <p class="font-semibold">Padaria da esquina</p>
+            <div class="flex items-center gap-3 md:contents">
+              <span class="inline-flex w-fit rounded-full bg-expense-soft px-2.5 py-0.5 text-xs font-bold text-expense">Gasto</span>
+              <span class="text-sm text-muted">Outros</span>
+            </div>
+            <p class="text-right text-sm font-semibold text-expense tabular-nums">− R$ 18,90</p>
+          </article>
+
+          <article class="flex flex-col gap-1 px-4 py-3 md:grid md:grid-cols-[7.5rem_minmax(0,1.5fr)_6.5rem_8rem_8.5rem] md:items-center md:px-5">
+            <time class="text-sm text-muted" datetime="2026-10-12">12/10/2026</time>
+            <p class="font-semibold">Recarga do Bilhete Único</p>
+            <div class="flex items-center gap-3 md:contents">
+              <span class="inline-flex w-fit rounded-full bg-expense-soft px-2.5 py-0.5 text-xs font-bold text-expense">Gasto</span>
+              <span class="text-sm text-muted">Outros</span>
+            </div>
+            <p class="text-right text-sm font-semibold text-expense tabular-nums">− R$ 22,00</p>
+          </article>
+
+          <article class="flex flex-col gap-1 px-4 py-3 md:grid md:grid-cols-[7.5rem_minmax(0,1.5fr)_6.5rem_8rem_8.5rem] md:items-center md:px-5">
+            <time class="text-sm text-muted" datetime="2026-10-12">12/10/2026</time>
+            <p class="font-semibold">Uber para a FIAP</p>
+            <div class="flex items-center gap-3 md:contents">
+              <span class="inline-flex w-fit rounded-full bg-expense-soft px-2.5 py-0.5 text-xs font-bold text-expense">Gasto</span>
+              <span class="text-sm text-muted">Transporte</span>
+            </div>
+            <p class="text-right text-sm font-semibold text-expense tabular-nums">− R$ 24,90</p>
+          </article>
+
+          <article class="flex flex-col gap-1 px-4 py-3 md:grid md:grid-cols-[7.5rem_minmax(0,1.5fr)_6.5rem_8rem_8.5rem] md:items-center md:px-5">
+            <time class="text-sm text-muted" datetime="2026-10-11">11/10/2026</time>
+            <p class="font-semibold">Conta de luz</p>
+            <div class="flex items-center gap-3 md:contents">
+              <span class="inline-flex w-fit rounded-full bg-expense-soft px-2.5 py-0.5 text-xs font-bold text-expense">Gasto</span>
+              <span class="text-sm text-muted">Moradia</span>
+            </div>
+            <p class="text-right text-sm font-semibold text-expense tabular-nums">− R$ 142,30</p>
+          </article>
+
+          <article class="flex flex-col gap-1 px-4 py-3 md:grid md:grid-cols-[7.5rem_minmax(0,1.5fr)_6.5rem_8rem_8.5rem] md:items-center md:px-5">
+            <time class="text-sm text-muted" datetime="2026-10-10">10/10/2026</time>
+            <p class="font-semibold">Farmácia</p>
+            <div class="flex items-center gap-3 md:contents">
+              <span class="inline-flex w-fit rounded-full bg-expense-soft px-2.5 py-0.5 text-xs font-bold text-expense">Gasto</span>
+              <span class="text-sm text-muted">Saúde</span>
+            </div>
+            <p class="text-right text-sm font-semibold text-expense tabular-nums">− R$ 37,80</p>
+          </article>
+
+          <article class="flex flex-col gap-1 px-4 py-3 md:grid md:grid-cols-[7.5rem_minmax(0,1.5fr)_6.5rem_8rem_8.5rem] md:items-center md:px-5">
+            <time class="text-sm text-muted" datetime="2026-10-09">09/10/2026</time>
+            <p class="font-semibold">Assinatura de streaming</p>
+            <div class="flex items-center gap-3 md:contents">
+              <span class="inline-flex w-fit rounded-full bg-expense-soft px-2.5 py-0.5 text-xs font-bold text-expense">Gasto</span>
+              <span class="text-sm text-muted">Outros</span>
+            </div>
+            <p class="text-right text-sm font-semibold text-expense tabular-nums">− R$ 34,90</p>
+          </article>
+
+          <article class="flex flex-col gap-1 px-4 py-3 md:grid md:grid-cols-[7.5rem_minmax(0,1.5fr)_6.5rem_8rem_8.5rem] md:items-center md:px-5">
+            <time class="text-sm text-muted" datetime="2026-10-08">08/10/2026</time>
+            <p class="font-semibold">Cinema</p>
+            <div class="flex items-center gap-3 md:contents">
+              <span class="inline-flex w-fit rounded-full bg-expense-soft px-2.5 py-0.5 text-xs font-bold text-expense">Gasto</span>
+              <span class="text-sm text-muted">Lazer</span>
+            </div>
+            <p class="text-right text-sm font-semibold text-expense tabular-nums">− R$ 48,00</p>
+          </article>
+
+          <article class="flex flex-col gap-1 px-4 py-3 md:grid md:grid-cols-[7.5rem_minmax(0,1.5fr)_6.5rem_8rem_8.5rem] md:items-center md:px-5">
+            <time class="text-sm text-muted" datetime="2026-10-07">07/10/2026</time>
+            <p class="font-semibold">Caderno</p>
+            <div class="flex items-center gap-3 md:contents">
+              <span class="inline-flex w-fit rounded-full bg-expense-soft px-2.5 py-0.5 text-xs font-bold text-expense">Gasto</span>
+              <span class="text-sm text-muted">Outros</span>
+            </div>
+            <p class="text-right text-sm font-semibold text-expense tabular-nums">− R$ 15,00</p>
+          </article>
+
+          <article class="flex flex-col gap-1 px-4 py-3 md:grid md:grid-cols-[7.5rem_minmax(0,1.5fr)_6.5rem_8rem_8.5rem] md:items-center md:px-5">
+            <time class="text-sm text-muted" datetime="2026-10-05">05/10/2026</time>
+            <p class="font-semibold">Material de aula</p>
+            <div class="flex items-center gap-3 md:contents">
+              <span class="inline-flex w-fit rounded-full bg-expense-soft px-2.5 py-0.5 text-xs font-bold text-expense">Gasto</span>
+              <span class="text-sm text-muted">Estudos</span>
+            </div>
+            <p class="text-right text-sm font-semibold text-expense tabular-nums">− R$ 63,50</p>
+          </article>
+
+          <article class="flex flex-col gap-1 px-4 py-3 md:grid md:grid-cols-[7.5rem_minmax(0,1.5fr)_6.5rem_8rem_8.5rem] md:items-center md:px-5">
+            <time class="text-sm text-muted" datetime="2026-10-02">02/10/2026</time>
+            <p class="font-semibold">Aluguel</p>
+            <div class="flex items-center gap-3 md:contents">
+              <span class="inline-flex w-fit rounded-full bg-expense-soft px-2.5 py-0.5 text-xs font-bold text-expense">Gasto</span>
+              <span class="text-sm text-muted">Moradia</span>
+            </div>
+            <p class="text-right text-sm font-semibold text-expense tabular-nums">− R$ 1.200,00</p>
+          </article>
+        </div>
+
+        <footer class="flex flex-col gap-1 border-t border-line bg-[#faf7f2] px-4 py-3 text-sm text-muted sm:flex-row sm:items-center sm:justify-between sm:px-5">
+          <p>Do mais recente para o mais antigo</p>
+          <p>Soma filtrada · <strong class="font-semibold text-ink tabular-nums">R$ 1.693,70</strong></p>
+        </footer>
+      </section>
+    </main>
+
+    <p class="mt-8 text-center text-xs text-muted">Jackson Costa de Paula · RM 575608</p>
+  </div>
+</body>
+</html>
